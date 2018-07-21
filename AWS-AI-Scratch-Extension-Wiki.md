@@ -11,4 +11,4 @@ For more information on Scratch extensions, see [here](https://scratchx.org/).
 
 ![Blocks for the extension](https://ceyhunozgun.github.io/awsAIScratchExtension/blocks.png)
 
-
+### init AWS [
