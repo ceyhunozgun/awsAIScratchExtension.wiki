@@ -7,6 +7,8 @@ Try extension [here](https://scratchx.org/?url=https://ceyhunozgun.github.io/aws
 
 For more information on Scratch extensions, see [here](https://scratchx.org/).
 
-# Blocks
+## Blocks
+
+![Blocks for the extension](https://ceyhunozgun.github.io/awsAIScratchExtension/blocks.png)
 
 
