@@ -38,3 +38,4 @@ Translates the text from selected source language to selected target language us
 
 ### translatedText
 Contains the translation result.
+
