@@ -23,7 +23,7 @@ This block asks AWS Access Key Id and Secret Access Key with JavaScript prompt m
 Selects the language that will be used by Amazon Polly. Currently supported languages are English, Spanish, French, German, Italian and Turkish.
 
 ### say [text]
-Converts text to speech using Polly **[synthesizeSpeech](https://docs.aws.amazon.com/polly/latest/dg/API_SynthesizeSpeech.html)** method in selected language and plays the audio file.
+Converts text to speech using Amazon Polly **[synthesizeSpeech](https://docs.aws.amazon.com/polly/latest/dg/API_SynthesizeSpeech.html)** method in selected language and plays the audio file.
 
 ## Amazon Translate Blocks
 
@@ -32,3 +32,9 @@ Selects the language that will be used as source language by Amazon Translate. C
 
 ### choose target language [language]
 Selects the language that will be used as the target language by Amazon Translate. 
+
+### translate [text]
+Translates the text from selected source language to selected target language using Amazon Translate [translateText](https://docs.aws.amazon.com/translate/latest/dg/API_TranslateText.html) method and sets translatedText variable.
+
+### translatedText
+Contains the translation result.
