@@ -6,6 +6,8 @@ Try extension with sample project that translates from English to Spanish [here]
 
 Try extension [here](https://scratchx.org/?url=https://ceyhunozgun.github.io/awsAIScratchExtension/awsAiServicesScratchExtension.js).
 
+Find code on GitHub [repo](https://github.com/ceyhunozgun/awsAIScratchExtension)
+
 For more information on Scratch extensions, see [here](https://scratchx.org/).
 
 # Blocks
