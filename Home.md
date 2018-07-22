@@ -16,7 +16,8 @@ For more information on Scratch extensions, see [here](https://scratchx.org/).
 
 ### init AWS [region]
 Initialize AWS JavaScript SDK for connecting to the specified [AWS region](https://docs.aws.amazon.com/AmazonRDS/latest/UserGuide/Concepts.RegionsAndAvailabilityZones.html).
-This block asks AWS Access Key Id and Secret Access Key with JavaScript prompt method and remembers if it is started again without closing the browser. For more information on getting access keys, see [here](https://docs.aws.amazon.com/general/latest/gr/aws-sec-cred-types.html#access-keys-and-secret-access-keys)
+This block asks AWS Access Key Id and Secret Access Key with JavaScript prompt method and remembers if it is started again without closing the browser. For more information on getting access keys, see [here](https://docs.aws.amazon.com/general/latest/gr/aws-sec-cred-types.html#access-keys-and-secret-access-keys).
+Please note that you **should keep your AWS secret keys private**, and I recommend you to apply 'Least Privileges' practice for these credentials like AmazonPollyReadOnlyAccess and TranslateReadOnly. For more information, see [IAM Best Practices](https://docs.aws.amazon.com/IAM/latest/UserGuide/best-practices.html). 
 
 ## Amazon Polly Blocks
 
